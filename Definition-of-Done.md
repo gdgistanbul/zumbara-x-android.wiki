@@ -7,7 +7,7 @@
 * Her bir user story tamamlandığında PO tarafından onaylanmalıdır.
 * Dökümanlar güncel tutulmalı.
 * Bir PR 2 kişinin onayından geçtikten sonra teste alınabilir.
-
+---
 * Assumptions of each user story should be met
 * Project builds without errors
 * UI tests written and passed
